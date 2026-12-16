@@ -1,0 +1,22 @@
+{
+  "name": "muddformer",
+  "family": "residual",
+  "title": "MUDDFormer",
+  "paper": {
+    "title": "MUDDFormer: Breaking Residual Bottlenecks in Transformers via Multiway Dynamic Dense Connections",
+    "url": "https://arxiv.org/abs/2502.12170"
+  },
+  "options": {
+    "ve_gate_source": "v",
+    "mudd_postnorm": true,
+    "expand_last": true,
+    "round64": true
+  },
+  "debug_options": {},
+  "shell": {
+    "layers": 24,
+    "mlp_width": 6144,
+    "window_pattern": "L"
+  },
+  "layer_multiple": 1
+}
